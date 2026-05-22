@@ -1,0 +1,26 @@
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.hero { 
+  background: linear-gradient(rgba(0,0,50,0.7), rgba(0,0,50,0.7)), 
+  url('https://juanantonioruiznutricion.com/wp-content/uploads/2020/06/concepto-dieta-mujer-deportiva-comida-sana_23-2148193237.jpg') center/cover no-repeat;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+.prose h3 {
+  color: #003087;
+}
+
+.prose p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}

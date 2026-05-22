@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutri-Atleta</title>
+
+  <link rel="icon" type="image/png" href="Nut.png">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <img src="Nut.png" alt="Logo NutriSport" class="w-12 h-12 object-contain">
+        <div>
+          <h1 class="text-2xl font-bold text-[#003087] leading-none tracking-tight">Nutri-Atleta</h1>
+        </div>
+      </div>
+      
+      <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-wide">
+        <a href="#inicio" class="hover:text-[#003087] transition">Inicio</a>
+        <a href="#info" class="hover:text-[#003087] transition">Nutrición</a>
+        <a href="#multimedia" class="hover:text-[#003087] transition">Multimedia</a>
+        <a href="#contacto" class="bg-[#003087] text-white px-5 py-2 rounded-full hover:bg-blue-800 transition">Contacto</a>
+      </div>
+
+      <button id="menuBtn" class="md:hidden text-2xl text-[#003087]">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t p-4 flex flex-col space-y-4 shadow-lg text-center font-bold">
+      <a href="#inicio">Inicio</a>
+      <a href="#info">Nutrición</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <section id="inicio" class="hero h-[70vh] flex items-center text-white text-center px-6">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight uppercase">La Ciencia de la Nutrición Deportiva</h1>
+      <p class="text-lg md:text-xl mb-8 opacity-90 max-w-2xl mx-auto font-light">
+        Optimiza tu rendimiento atlético mediante una alimentación estratégica diseñada para la alta competencia.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#info" class="bg-white text-[#003087] px-8 py-3 rounded-full text-sm font-bold hover:bg-gray-100 transition shadow-lg uppercase">Saber más</a>
+        <a href="#contacto" class="border-2 border-white text-white px-8 py-3 rounded-full text-sm font-bold hover:bg-white hover:text-[#003087] transition uppercase">Contactar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="info" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Fundamentos del Deporte</h2>
+        <div class="w-20 h-1 bg-[#003087] mx-auto"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="p-8 bg-gray-50 rounded-2xl card-hover border-b-4 border-[#003087]">
+          <i class="fa-solid fa-apple-whole text-3xl text-[#003087] mb-6"></i>
+          <h3 class="text-xl font-bold mb-4 italic">¿Qué es?</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Es la rama especializada que educa al deportista sobre qué, cuándo y por qué comer para favorecer la recuperación y el éxito atlético.</p>
+        </div>
+        <div class="p-8 bg-gray-50 rounded-2xl card-hover border-b-4 border-[#003087]">
+          <i class="fa-solid fa-person-running text-3xl text-[#003087] mb-6"></i>
+          <h3 class="text-xl font-bold mb-4 italic">Rendimiento</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Una nutrición adecuada permite alcanzar mayores intensidades de trabajo. Sin ella, el talento nunca llega a su máximo potencial.</p>
+        </div>
+        <div class="p-8 bg-gray-50 rounded-2xl card-hover border-b-4 border-[#003087]">
+          <i class="fa-solid fa-vial text-3xl text-[#003087] mb-6"></i>
+          <h3 class="text-xl font-bold mb-4 italic">Suplementación</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Son herramientas de apoyo personalizadas. No sustituyen la comida, pero optimizan los resultados en atletas de élite.</p>
+        </div>
+      </div>
+
+      <div class="mt-20 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-[#003087]">La Importancia de la Nutrición Aplicada al Deporte</h2>
+        <div class="prose prose-gray max-w-none text-gray-700 leading-relaxed">
+          <p class="mb-8">La alimentación es uno de los diversos factores de los que depende el rendimiento atlético. Entrevista con nuestra especialista en dietética y nutrición humana, <strong>Sandra Sardina</strong>.</p>
+
+          <h3 class="text-2xl font-bold mt-10 mb-4 text-[#003087]">¿Qué es la nutrición deportiva?</h3>
+          <p class="mb-8">La nutrición deportiva es la rama de la nutrición humana especializada en las personas que practican deporte. No olvida los criterios básicos de alimentación equilibrada durante el día a día, para afrontar las cargas de entreno y favorecer la recuperación. Mediante la nutrición deportiva se aconseja, se guía y se educa al deportista a saber qué, cuándo y por qué se deben comer y beber ciertos alimentos u otros.</p>
+
+          <h3 class="text-2xl font-bold mt-10 mb-4 text-[#003087]">La importancia de la nutrición deportiva</h3>
+          <p class="mb-8">Mediante una correcta alimentación mejorará significativamente el rendimiento y la recuperación. Un entrenamiento acompañado de una nutrición adecuada podrá alcanzar mayores intensidades de trabajo y duración del mismo. Con la nutrición deportiva no se crean «supercampeones», pero sí puede haber campeones que nunca lleguen a serlo porque no se alimentan e hidratan correctamente.</p>
+
+          <h3 class="text-2xl font-bold mt-10 mb-4 text-[#003087]">¿Cómo influye la alimentación en el rendimiento de un deportista?</h3>
+          <p class="mb-8">Aportando los nutrientes necesarios para mantener un estado óptimo de salud. Según se alimente un deportista podrá ver como su rendimiento mejora o por el contrario queda limitado o incluso disminuye, ya que una mala alimentación puede favorecer las lesiones y la fatiga.</p>
+
+          <h3 class="text-2xl font-bold mt-10 mb-4 text-[#003087]">¿Qué tipo de deportes requieren una alimentación más específica?</h3>
+          <p class="mb-8">Todos los deportes necesitan de una intervención dietética nutricional, especialmente los deportes de más de dos horas de duración y alta intensidad (trails, ultras-trails, maratones, triatlones, etc.).</p>
+
+          <h3 class="text-2xl font-bold mt-10 mb-4 text-[#003087]">¿Cuál es su opinión acerca de los suplementos nutricionales?</h3>
+          <p class="mb-8">Los suplementos son de gran ayuda para los deportistas que mantengan una adecuada alimentación. Prefiero la suplementación personalizada según necesidades individualizadas de cada deportista.</p>
+
+          <h3 class="text-2xl font-bold mt-10 mb-4 text-[#003087]">¿Qué indicadores debemos tener en cuenta para saber si nuestra alimentación es equilibrada?</h3>
+          <p>Una dieta equilibrada cubre todas las necesidades de macro y micronutrientes, aporta suficiencia energética, es variada, incluye todos los grupos de alimentos y resulta atractiva al paladar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="multimedia" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-bold mb-6 text-[#003087]">Recursos Educativos</h2>
+          <p class="text-gray-600 mb-8">Visualiza las estrategias clave para mejorar tu salud y recuperación.</p>
+          <div class="grid grid-cols-2 gap-4">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300" class="rounded-lg shadow-md hover:opacity-80 transition cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=300" class="rounded-lg shadow-md hover:opacity-80 transition cursor-pointer">
+          </div>
+        </div>
+        <div class="bg-white p-4 rounded-3xl shadow-2xl">
+          <div class="aspect-video rounded-2xl overflow-hidden">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/7paIcQN87WY" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-900">¿Listo para mejorar tu rendimiento?</h2>
+        <p class="text-gray-600 mt-3 text-lg">Contáctanos para mas Información!!</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12">
+        <div class="bg-gray-50 p-10 rounded-3xl">
+          <h3 class="text-2xl font-bold mb-8 text-[#003087]">Información de Contacto</h3>
+          <div class="space-y-8">
+            <div class="flex gap-5">
+              <div class="w-12 h-12 bg-[#003087]/10 rounded-2xl flex items-center justify-center text-2xl text-[#003087]"><i class="fa-solid fa-envelope"></i></div>
+              <div><p class="font-semibold">Correo</p><a href="mailto:info@nutrisport.com" class="text-[#003087]">nutriatlet@gmail.com</a></div>
+            </div>
+           
+          </div>
+        </div>
+
+        <div class="bg-[#003087] p-10 md:p-12 rounded-3xl shadow-2xl text-white">
+          <h3 class="text-2xl font-bold mb-6">Envíanos tus datos</h3>
+          <form id="registroForm" class="space-y-6">
+            <input type="text" id="nombre" placeholder="Nombre completo" required class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 text-white placeholder-white/70 outline-none">
+            <input type="email" id="email" placeholder="Correo electrónico" required class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 text-white placeholder-white/70 outline-none">
+            <input type="tel" id="telefono" placeholder="Teléfono / WhatsApp" class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 text-white placeholder-white/70 outline-none">
+            <select id="tipo" class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 text-white outline-none">
+              <option value="">Tipo de consulta</option>
+              <option value="asesoria" >Asesoría Nutricional</option>
+              <option value="plan">Plan Personalizado</option>
+              <option value="competencia">Preparación para Competencia</option>
+            </select>
+            <textarea id="mensaje" placeholder="Cuéntanos tus objetivos deportivos..." rows="5" required class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 text-white placeholder-white/70 outline-none"></textarea>
+            <button type="submit" class="w-full bg-white text-[#003087] font-bold py-4 rounded-2xl hover:bg-gray-100 transition">Enviar Mensaje</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-12 text-center">
+    <p class="text-sm opacity-40">© 2026 NutriSport. UABC - Facultad de Deportes.</p>
+  </footer>
+
+  <div id="chat-container" class="fixed bottom-6 right-6 z-[100]">
+    <button onclick="toggleChat()" class="bg-[#003087] hover:bg-[#00256b] text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center text-3xl transition-all">
+      <i class="fa-solid fa-robot"></i>
+    </button>
+
+    <div id="chat-window" class="hidden w-96 h-[520px] bg-white shadow-2xl rounded-3xl overflow-hidden border border-gray-200 flex flex-col">
+      <div class="bg-[#003087] p-4 text-white flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 bg-white/20 rounded-2xl flex items-center justify-center text-xl">🤖</div>
+          <div>
+            <p class="font-bold text-lg leading-none">NutriBot IA</p>
+            <p class="text-xs opacity-75">Nutrición Deportiva</p>
+          </div>
+        </div>
+        <button onclick="toggleChat()" class="text-3xl leading-none hover:text-gray-300">&times;</button>
+      </div>
+
+      <div id="chat-content" class="flex-1 p-5 overflow-y-auto bg-[#f8fafc] space-y-4 text-sm"></div>
+
+      <div class="px-4 py-3 border-t bg-white grid grid-cols-2 gap-2 text-xs">
+        <button onclick="quickReply('dieta')" class="bg-gray-100 hover:bg-gray-200 py-3 rounded-2xl transition">Dieta Deportiva</button>
+        <button onclick="quickReply('suplementos')" class="bg-gray-100 hover:bg-gray-200 py-3 rounded-2xl transition">Suplementos</button>
+        <button onclick="quickReply('hidratacion')" class="bg-gray-100 hover:bg-gray-200 py-3 rounded-2xl transition">Hidratación</button>
+        <button onclick="quickReply('maraton')" class="bg-gray-100 hover:bg-gray-200 py-3 rounded-2xl transition">Maratón</button>
+      </div>
+
+      <div class="p-4 border-t bg-white flex gap-2">
+        <input id="chat-input" type="text" placeholder="Escribe tu pregunta aquí..." class="flex-1 border border-gray-300 focus:border-[#003087] rounded-3xl px-5 py-3 outline-none text-sm">
+        <button onclick="sendMessage()" class="bg-[#003087] hover:bg-[#00256b] text-white w-12 h-12 rounded-3xl flex items-center justify-center transition">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="env.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
